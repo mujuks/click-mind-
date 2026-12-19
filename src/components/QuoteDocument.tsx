@@ -125,17 +125,21 @@ export function QuoteDocument({ quote }: QuoteDocumentProps) {
     >
       {/* Header */}
       <div className="flex flex-wrap items-end justify-between gap-4 bg-[linear-gradient(120deg,#14283D_0%,#1F3F5E_55%,#2E78B5_120%)] px-6 py-6 sm:px-8 sm:py-7 print:bg-navy">
-        <div className="flex items-center gap-4">
-          <img
-            src="/logo.jpeg"
-            alt="Click Mind logo"
-            className="h-14 w-14 rounded-full object-cover ring-2 ring-white/20 shadow-[0_0_20px_4px_rgb(94_158_214_/_0.25)] print:h-12 print:w-12"
-          />
+                <div className="flex items-center gap-4">
+          <div className="relative shrink-0">
+            <span aria-hidden className="absolute -inset-1 rounded-full bg-white/10 blur-[2px]" />
+            <img
+              src="/logo.jpeg"
+              alt="Click Mind logo"
+              className="relative h-16 w-16 rounded-full border border-white/25 object-cover shadow-[0_10px_24px_-10px_rgb(0_0_0_/_0.45)] ring-2 ring-white/20 print:h-14 print:w-14"
+            />
+          </div>
           <div>
-            <p className="font-display text-2xl font-extrabold tracking-[0.08em] text-white">
+            <p className="eyebrow text-[#cfe6fb]">Official Quotation</p>
+            <p className="mt-1 font-display text-2xl font-extrabold tracking-[0.04em] text-white sm:text-[1.7rem]">
               {siteConfig.name}
             </p>
-            <p className="mt-1.5 text-[11px] font-medium tracking-[0.22em] text-ice/70 uppercase">
+            <p className="mt-1.5 text-[11px] font-medium tracking-[0.18em] text-ice/75 uppercase">
               {siteConfig.slogan}
             </p>
           </div>
@@ -280,6 +284,7 @@ export function QuoteDocument({ quote }: QuoteDocumentProps) {
     </article>
   );
 }
+
 
 
 
