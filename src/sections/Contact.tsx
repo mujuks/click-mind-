@@ -5,6 +5,7 @@ import { SectionHeading } from '../components/SectionHeading';
 import { ContactForm } from '../components/ContactForm';
 import { WhatsAppButton } from '../components/WhatsAppButton';
 import { Reveal } from '../components/Reveal';
+import { TikTokIcon } from '../components/TikTokIcon';
 
 type ContactPreset = {
   presetService?: string;
@@ -16,6 +17,7 @@ const isPlaceholder = (value: string) => value.startsWith('[');
 export function Contact() {
   const { state } = useLocation();
   const { presetService = '', presetNonce = 0 } = (state ?? {}) as ContactPreset;
+  const tikTok = siteConfig.socials.find((social) => social.name === 'TikTok' && social.url);
 
   const socialIcons: Record<string, typeof Facebook> = {
     Facebook,
@@ -136,7 +138,7 @@ export function Contact() {
                           title={`${s.name} link coming soon`}
                           aria-label={`${s.name} — link coming soon`}
                         >
-                          <SocialIcon size={17} aria-hidden />
+                          {s.name === 'TikTok' ? <TikTokIcon className="h-[17px] w-[17px]" /> : <SocialIcon size={17} aria-hidden />}
                         </span>
                       ) : (
                         <a
@@ -147,11 +149,22 @@ export function Contact() {
                           aria-label={s.name}
                           className={className}
                         >
-                          <SocialIcon size={17} aria-hidden />
+                          {s.name === 'TikTok' ? <TikTokIcon className="h-[17px] w-[17px]" /> : <SocialIcon size={17} aria-hidden />}
                         </a>
                       );
                     })}
                   </div>
+                  {tikTok?.url && (
+                    <a
+                      href={tikTok.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-electric-soft transition-colors hover:text-electric"
+                    >
+                      <TikTokIcon className="h-[17px] w-[17px]" />
+                      Follow @click_mind on TikTok
+                    </a>
+                  )}
                 </div>
 
                 <div className="mt-8">

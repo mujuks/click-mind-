@@ -72,6 +72,7 @@ export const siteConfig = {
    * are hidden automatically so no dead links ever render.
    */
   socials: [
+    { name: 'TikTok', url: 'https://www.tiktok.com/@click_mind' },
     { name: 'Facebook', url: '' },
     { name: 'Instagram', url: '' },
     { name: 'X', url: '' },
