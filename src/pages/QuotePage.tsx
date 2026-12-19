@@ -134,7 +134,7 @@ export function QuotePage() {
     }`;
 
   return (
-    <div className="bg-ice pt-[72px]">
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
       <section className="py-16 sm:py-20 print:hidden">
         <div className="container-site">
           <SectionHeading
@@ -288,7 +288,7 @@ export function QuotePage() {
                             key={line.item}
                             className={`flex min-h-[48px] cursor-pointer items-center gap-3 rounded-xl border px-3.5 py-3 text-sm transition-colors ${
                               on
-                                ? 'border-electric bg-white shadow-[0_0_0_1px_rgb(8_123_250_/_0.35)]'
+                                ? 'border-electric bg-white shadow-[0_0_0_1px_rgb(94_158_214_/_0.35)]'
                                 : 'border-navy/15 bg-white hover:border-navy/30'
                             }`}
                           >
@@ -296,7 +296,7 @@ export function QuotePage() {
                               type="checkbox"
                               checked={on}
                               onChange={() => toggleItem(line.item)}
-                              className="h-4.5 w-4.5 shrink-0 accent-[#087bfa]"
+                              className="h-4.5 w-4.5 shrink-0 accent-[#A9D4F5]"
                             />
                             <span className="flex-1 text-ink/90">{line.item}</span>
                             <span className="shrink-0 font-display text-xs font-bold text-action">
@@ -347,7 +347,7 @@ export function QuotePage() {
 
                 <button
                   type="submit"
-                  className="mt-6 inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-action px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_36px_-14px_rgb(10_108_224_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-action-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric"
+                  className="mt-6 inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-action px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_36px_-14px_rgb(0_113_227_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-action-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric"
                 >
                   <Sparkles size={17} aria-hidden />
                   Generate &amp; send my PDF quote
@@ -388,7 +388,7 @@ export function QuotePage() {
                     {delivery === 'shared' &&
                       'Your PDF was handed to the share sheet — pick WhatsApp (your number) or e-mail (your address) to send the file.'}
                     {delivery === 'downloaded' &&
-                      `Saved as M-TECH-Quote-${quote.ref}.pdf — attach this file in WhatsApp or e-mail to your contacts.`}
+                      `Saved as Click Mind-Quote-${quote.ref}.pdf — attach this file in WhatsApp or e-mail to your contacts.`}
                     {delivery === 'dismissed' &&
                       'Sharing was cancelled. Your PDF is still ready below — use “Send PDF” to try again.'}
                     {delivery === 'idle' && 'Your PDF quote is ready to send.'}
@@ -453,3 +453,9 @@ export function QuotePage() {
     </div>
   );
 }
+
+
+
+
+
+

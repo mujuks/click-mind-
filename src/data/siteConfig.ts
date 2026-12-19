@@ -8,10 +8,10 @@
  * ⚠️ OWNER: please confirm the country code (+254) is correct for both numbers.
  */
 export const siteConfig = {
-  name: 'M-TECH',
+  name: 'Click Mind',
   tagline: 'Your Vision. Our Creativity. Digital Excellence.',
   slogan: 'Build • Design • Grow',
-  copyright: '© 2026 M-TECH. All Rights Reserved.',
+  copyright: '© 2026 Click Mind. All Rights Reserved.',
   footerNote: "Let's bring your ideas to life!",
 
   phones: [
@@ -63,7 +63,7 @@ export const siteConfig = {
     mpesaPaybill: '',
     mpesaTill: '',
     /** Account / invoice number prefix used in M-Pesa references. */
-    mpesaAccount: 'MTECH',
+    mpesaAccount: 'CLICKMIND',
     paystackUrl: '',
   } as const,
 

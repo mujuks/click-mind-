@@ -19,7 +19,7 @@ export function ProcessStep({ step, index, isLast = false }: ProcessStepProps) {
       )}
 
       <div className="relative flex items-start gap-5 md:flex-col md:items-center md:text-center">
-        <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-navy font-display text-sm font-extrabold text-white ring-4 ring-electric/25 shadow-[0_0_24px_4px_rgb(8_123_250_/_0.35)]">
+        <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-navy font-display text-sm font-extrabold text-white ring-4 ring-electric/25 shadow-[0_0_24px_4px_rgb(94_158_214_/_0.35)]">
           {step.step}
         </div>
 
@@ -43,3 +43,6 @@ export function ProcessStep({ step, index, isLast = false }: ProcessStepProps) {
     </Reveal>
   );
 }
+
+
+

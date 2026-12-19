@@ -20,7 +20,7 @@ export function PostCard({ post, index = 0 }: PostCardProps) {
     <Reveal delay={Math.min(index * 0.08, 0.3)} className="h-full">
       <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-navy/10 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-electric/40 hover:shadow-card-hover">
         {/* Gradient banner with tag */}
-        <div className="relative bg-[linear-gradient(135deg,#0B2A55_0%,#0A56B5_55%,#087BFA_120%)] px-7 py-8">
+        <div className="relative bg-[linear-gradient(135deg,#2F3A45_0%,#5E9ED6_55%,#A9D4F5_120%)] px-7 py-8">
           <div
             aria-hidden
             className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_80%_0%,rgb(255_255_255_/_0.18),transparent_70%)]"
@@ -38,7 +38,7 @@ export function PostCard({ post, index = 0 }: PostCardProps) {
           <h3 className="relative mt-5 font-display text-lg font-extrabold leading-snug tracking-tight text-white">
             <Link
               to={`/blog/${post.slug}`}
-              className="transition-colors hover:text-amber focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B2A55]"
+              className="transition-colors hover:text-amber focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-[#2F3A45]"
             >
               {post.title}
             </Link>
@@ -79,3 +79,6 @@ export function PostCard({ post, index = 0 }: PostCardProps) {
     </Reveal>
   );
 }
+
+
+

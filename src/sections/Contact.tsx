@@ -31,7 +31,7 @@ export function Contact() {
           eyebrow="Contact us"
           title="Let's build something amazing together"
           highlight="amazing"
-          subtitle="Have an idea, a business, or a project in mind? Let's discuss how M-TECH can help bring it to life."
+          subtitle="Have an idea, a business, or a project in mind? Let's discuss how Click Mind can help bring it to life."
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
@@ -40,13 +40,13 @@ export function Contact() {
             <div className="relative flex h-full flex-col overflow-hidden rounded-[28px] bg-navy p-7 text-white sm:p-9">
               <div
                 aria-hidden
-                className="pointer-events-none absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_15%_0%,rgb(8_123_250_/_0.35),transparent_50%),radial-gradient(circle_at_90%_100%,rgb(10_86_181_/_0.45),transparent_50%)]"
+                className="pointer-events-none absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_15%_0%,rgb(94_158_214_/_0.35),transparent_50%),radial-gradient(circle_at_90%_100%,rgb(94_158_214_/_0.45),transparent_50%)]"
               />
 
               <div className="relative">
                 <p className="eyebrow text-amber">Get in touch</p>
                 <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-white">
-                  Talk to M-TECH
+                  Talk to Click Mind
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-ice/70">
                   Call or WhatsApp us — we usually reply quickly during business hours.
@@ -72,7 +72,7 @@ export function Contact() {
                             href={waChat(toInternational(phone.tel))}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`WhatsApp M-TECH on ${phone.display}`}
+                            aria-label={`WhatsApp Click Mind on ${phone.display}`}
                             className="inline-flex h-11 w-11 items-center justify-center border-l border-white/15 text-ice/80 transition-colors duration-300 hover:bg-electric hover:text-white"
                           >
                             <MessageCircle size={16} aria-hidden />
@@ -180,3 +180,7 @@ export function Contact() {
     </section>
   );
 }
+
+
+
+

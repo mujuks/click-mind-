@@ -104,7 +104,7 @@ export function Stats({ variant = 'band', className = '' }: StatsProps) {
       aria-labelledby="stats-heading"
       className={
         isBand
-          ? `relative overflow-hidden bg-[linear-gradient(135deg,#06152E_0%,#0B2A55_50%,#0A56B5_120%)] py-16 sm:py-20 ${className}`
+          ? `relative overflow-hidden bg-[linear-gradient(135deg,#1D1D1F_0%,#2F3A45_50%,#5E9ED6_120%)] py-16 sm:py-20 ${className}`
           : `bg-white py-16 sm:py-20 ${className}`
       }
     >
@@ -154,3 +154,6 @@ export function Stats({ variant = 'band', className = '' }: StatsProps) {
     </section>
   );
 }
+
+
+

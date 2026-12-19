@@ -2,16 +2,16 @@ import { useLayoutEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 const PAGE_TITLES: Record<string, string> = {
-  '/': 'M-TECH | Build • Design • Grow — Websites, Branding & Digital Solutions',
-  '/about': 'About Us | M-TECH',
-  '/services': 'Services | M-TECH',
-  '/classes': 'Classes & Training | M-TECH',
-  '/portfolio': 'Portfolio | M-TECH',
-  '/pricing': 'Pricing | M-TECH',
-  '/contact': 'Contact Us | M-TECH',
-  '/quote': 'Get a Quote | M-TECH',
-  '/payment': 'Payment | M-TECH',
-  '/blog': 'Blog | M-TECH',
+  '/': 'Click Mind | Build • Design • Grow — Websites, Branding & Digital Solutions',
+  '/about': 'About Us | Click Mind',
+  '/services': 'Services | Click Mind',
+  '/classes': 'Classes & Training | Click Mind',
+  '/portfolio': 'Portfolio | Click Mind',
+  '/pricing': 'Pricing | Click Mind',
+  '/contact': 'Contact Us | Click Mind',
+  '/quote': 'Get a Quote | Click Mind',
+  '/payment': 'Payment | Click Mind',
+  '/blog': 'Blog | Click Mind',
 };
 
 /**
@@ -23,9 +23,9 @@ export function RouteEffects() {
 
   useLayoutEffect(() => {
     if (pathname.startsWith('/blog/')) {
-      document.title = 'Article | M-TECH Blog';
+      document.title = 'Article | Click Mind Blog';
     } else {
-      document.title = PAGE_TITLES[pathname] ?? 'Page Not Found | M-TECH';
+      document.title = PAGE_TITLES[pathname] ?? 'Page Not Found | Click Mind';
     }
 
     if (hash) {
@@ -41,3 +41,4 @@ export function RouteEffects() {
 
   return null;
 }
+

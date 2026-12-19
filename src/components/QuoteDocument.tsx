@@ -17,7 +17,7 @@ function Stamp({ quote }: { quote: Quote }) {
     <svg
       viewBox="0 0 220 220"
       role="img"
-      aria-label={`Official M-TECH stamp for quote ${quote.ref}`}
+      aria-label={`Official Click Mind stamp for quote ${quote.ref}`}
       className="h-36 w-36 -rotate-6 sm:h-40 sm:w-40 print:h-36 print:w-36"
     >
       <defs>
@@ -59,12 +59,8 @@ function Stamp({ quote }: { quote: Quote }) {
         </text>
 
         {/* Side stars */}
-        <text x="24" y="116" textAnchor="middle" fill={ink} fontSize="14" fontFamily="serif">
-          ★
-        </text>
-        <text x="196" y="116" textAnchor="middle" fill={ink} fontSize="14" fontFamily="serif">
-          ★
-        </text>
+        <text x="24" y="116" textAnchor="middle" fill={ink} fontSize="14" fontFamily="serif">*</text>
+        <text x="196" y="116" textAnchor="middle" fill={ink} fontSize="14" fontFamily="serif">*</text>
 
         {/* Centre block */}
         <line x1="52" y1="86" x2="168" y2="86" stroke={ink} strokeWidth="1.5" />
@@ -128,14 +124,21 @@ export function QuoteDocument({ quote }: QuoteDocumentProps) {
       className="overflow-hidden rounded-[24px] border border-navy/10 bg-white shadow-card print:rounded-none print:border-0 print:shadow-none"
     >
       {/* Header */}
-      <div className="flex flex-wrap items-end justify-between gap-4 bg-[linear-gradient(120deg,#06152E_0%,#0B2A55_55%,#0A6CE0_120%)] px-6 py-6 sm:px-8 sm:py-7 print:bg-navy">
-        <div>
-          <p className="font-display text-2xl font-extrabold tracking-[0.2em] text-white">
-            {siteConfig.name}
-          </p>
-          <p className="mt-1.5 text-[11px] font-medium tracking-[0.22em] text-ice/70 uppercase">
-            {siteConfig.slogan}
-          </p>
+      <div className="flex flex-wrap items-end justify-between gap-4 bg-[linear-gradient(120deg,#14283D_0%,#1F3F5E_55%,#2E78B5_120%)] px-6 py-6 sm:px-8 sm:py-7 print:bg-navy">
+        <div className="flex items-center gap-4">
+          <img
+            src="/logo.jpeg"
+            alt="Click Mind logo"
+            className="h-14 w-14 rounded-full object-cover ring-2 ring-white/20 shadow-[0_0_20px_4px_rgb(94_158_214_/_0.25)] print:h-12 print:w-12"
+          />
+          <div>
+            <p className="font-display text-2xl font-extrabold tracking-[0.08em] text-white">
+              {siteConfig.name}
+            </p>
+            <p className="mt-1.5 text-[11px] font-medium tracking-[0.22em] text-ice/70 uppercase">
+              {siteConfig.slogan}
+            </p>
+          </div>
         </div>
         <div className="text-right">
           <p className="flex items-center justify-end gap-2 text-xs font-bold tracking-[0.2em] text-white/80 uppercase">
@@ -277,3 +280,9 @@ export function QuoteDocument({ quote }: QuoteDocumentProps) {
     </article>
   );
 }
+
+
+
+
+
+

@@ -28,10 +28,10 @@ export function SuccessStory() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <article className="relative mt-12 overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,#06152E_0%,#0B2A55_50%,#0A56B5_120%)] p-8 sm:p-10 lg:p-12">
+          <article className="relative mt-12 overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,#1D1D1F_0%,#2F3A45_50%,#5E9ED6_120%)] p-8 sm:p-10 lg:p-12">
             <div
               aria-hidden
-              className="absolute inset-0 bg-[radial-gradient(ellipse_50%_60%_at_90%_10%,rgb(8_123_250_/_0.35),transparent_70%)]"
+              className="absolute inset-0 bg-[radial-gradient(ellipse_50%_60%_at_90%_10%,rgb(94_158_214_/_0.35),transparent_70%)]"
             />
             <div
               aria-hidden
@@ -96,3 +96,6 @@ export function SuccessStory() {
     </section>
   );
 }
+
+
+

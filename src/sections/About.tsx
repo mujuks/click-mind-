@@ -12,8 +12,8 @@ export function About() {
       <div className="container-site">
         <SectionHeading
           eyebrow="About us"
-          title="About M-TECH"
-          highlight="M-TECH"
+          title="About Click Mind"
+          highlight="Click Mind"
           subtitle={aboutIntro}
         />
 
@@ -58,7 +58,7 @@ export function About() {
 
           {/* Navy visual panel — video background with brand message overlay */}
           <Reveal delay={0.15} className="h-full">
-            <div className="relative flex h-full min-h-[420px] items-center justify-center overflow-hidden rounded-[28px] bg-[linear-gradient(150deg,#06152E_0%,#0B2A55_45%,#0A56B5_100%)] p-8">
+            <div className="relative flex h-full min-h-[420px] items-center justify-center overflow-hidden rounded-[28px] bg-[linear-gradient(150deg,#1D1D1F_0%,#3A4652_42%,#6B8FAF_100%)] p-8">
               <video
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover"
                 src="/projects/HERO%20VIDEO.mp4"
@@ -72,12 +72,12 @@ export function About() {
               {/* Navy/blue tint keeps text readable and the palette cohesive */}
               <div
                 aria-hidden
-                className="absolute inset-0 bg-[linear-gradient(150deg,rgb(6_21_46_/_0.82)_0%,rgb(11_42_85_/_0.68)_45%,rgb(10_86_181_/_0.55)_100%)]"
+                className="absolute inset-0 bg-[linear-gradient(150deg,rgb(29_29_31_/_0.72)_0%,rgb(58_70_82_/_0.52)_45%,rgb(94_158_214_/_0.24)_100%)]"
               />
               {/* Glowing blue radial lighting */}
               <div
                 aria-hidden
-                className="pointer-events-none absolute inset-0 [background-image:radial-gradient(circle_at_50%_45%,rgb(8_123_250_/_0.42),transparent_62%),radial-gradient(circle_at_85%_90%,rgb(10_108_224_/_0.35),transparent_55%)]"
+                className="pointer-events-none absolute inset-0 [background-image:radial-gradient(circle_at_50%_45%,rgb(94_158_214_/_0.42),transparent_62%),radial-gradient(circle_at_85%_90%,rgb(0_113_227_/_0.35),transparent_55%)]"
               />
               {/* Two circular decorative outlines */}
               <div
@@ -94,7 +94,7 @@ export function About() {
               />
 
               <div className="relative text-center">
-                <p className="eyebrow text-electric-soft">M-TECH</p>
+                <p className="eyebrow text-electric-soft">Click Mind</p>
                 <p className="mt-4 font-display text-3xl font-extrabold tracking-[0.15em] text-white sm:text-4xl">
                   BUILD <span className="text-amber">•</span> DESIGN{' '}
                   <span className="text-amber">•</span> GROW
@@ -114,3 +114,8 @@ export function About() {
     </section>
   );
 }
+
+
+
+
+

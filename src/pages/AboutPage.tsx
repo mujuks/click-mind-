@@ -5,7 +5,7 @@ import { Why } from '../sections/Why';
 
 export function AboutPage() {
   return (
-    <div className="bg-ice pt-[72px]">
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
       <Breadcrumbs items={[{ label: 'About Us' }]} />
       <About />
       <Stats />
@@ -13,3 +13,4 @@ export function AboutPage() {
     </div>
   );
 }
+

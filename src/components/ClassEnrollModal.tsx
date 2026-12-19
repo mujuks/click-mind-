@@ -91,7 +91,7 @@ export function ClassEnrollModal({ course, onClose }: ClassEnrollModalProps) {
             transition={{ duration: reduce ? 0 : 0.25, ease: 'easeOut' }}
           >
             {/* Header */}
-            <div className="flex items-start justify-between gap-4 bg-[linear-gradient(120deg,#06152E_0%,#0B2A55_55%,#0A6CE0_120%)] p-6 print:hidden">
+            <div className="flex items-start justify-between gap-4 bg-[linear-gradient(120deg,#1D1D1F_0%,#2F3A45_55%,#0071E3_120%)] p-6 print:hidden">
               <div className="flex items-start gap-3">
                 {Icon && (
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15">
@@ -139,7 +139,7 @@ export function ClassEnrollModal({ course, onClose }: ClassEnrollModalProps) {
                         <label
                           className={`flex cursor-pointer items-start gap-3 rounded-2xl border p-4 transition-colors ${
                             on
-                              ? 'border-electric bg-white shadow-[0_0_0_1px_rgb(8_123_250_/_0.35)]'
+                              ? 'border-electric bg-white shadow-[0_0_0_1px_rgb(94_158_214_/_0.35)]'
                               : 'border-navy/10 bg-ice/50 hover:border-navy/30'
                           }`}
                         >
@@ -147,7 +147,7 @@ export function ClassEnrollModal({ course, onClose }: ClassEnrollModalProps) {
                             type="checkbox"
                             checked={on}
                             onChange={() => toggle(unit.name)}
-                            className="mt-1 h-4.5 w-4.5 shrink-0 accent-[#087bfa]"
+                            className="mt-1 h-4.5 w-4.5 shrink-0 accent-[#A9D4F5]"
                           />
                           <span className="min-w-0 flex-1">
                             <span className="flex flex-wrap items-start justify-between gap-2">
@@ -219,3 +219,6 @@ export function ClassEnrollModal({ course, onClose }: ClassEnrollModalProps) {
     </AnimatePresence>
   );
 }
+
+
+

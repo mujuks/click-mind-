@@ -76,7 +76,7 @@ export function buildQuote(input: QuoteInput, selected: string[]): Quote {
   const lines = getQuoteLines(input.service).filter((line) => picked.has(line.item));
 
   return {
-    ref: makeRef('MT', issued),
+    ref: makeRef('CM', issued),
     issued: DATE_FMT.format(issued),
     validUntil: DATE_FMT.format(validUntil),
     client: {
@@ -98,7 +98,7 @@ export function buildQuote(input: QuoteInput, selected: string[]): Quote {
 /** Plain text used as the e-mail body alongside the PDF attachment. */
 export function quoteToText(quote: Quote): string {
   const parts: string[] = [
-    `M-TECH — QUOTE ${quote.ref}`,
+    `Click Mind — QUOTE ${quote.ref}`,
     `Issued ${quote.issued} · Valid until ${quote.validUntil}`,
     '',
     `Prepared for: ${quote.client.name}`,
@@ -161,7 +161,7 @@ export async function quoteToPdf(quote: Quote): Promise<Blob> {
     doc.setFont('helvetica', 'bold');
     if (first) {
       doc.setFontSize(22);
-      doc.text('M-TECH', M, 48);
+      doc.text(siteConfig.name, M, 48);
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(9);
       doc.text(pdfSafe(siteConfig.slogan.toUpperCase()), M, 66);
@@ -173,7 +173,7 @@ export async function quoteToPdf(quote: Quote): Promise<Blob> {
       y = 136;
     } else {
       doc.setFontSize(12);
-      doc.text('M-TECH', M, 32);
+      doc.text(siteConfig.name, M, 32);
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(9);
       doc.text(`Quote ${quote.ref}`, W - M, 32, { align: 'right' });
@@ -410,7 +410,7 @@ export async function quoteToPdf(quote: Quote): Promise<Blob> {
 }
 
 function fileNameFor(quote: Quote): string {
-  return `M-TECH-Quote-${quote.ref}.pdf`;
+  return `Click Mind-Quote-${quote.ref}.pdf`;
 }
 
 /** Places text along a circular arc (used by the official stamp). */
@@ -520,7 +520,7 @@ export async function deliverQuotePdf(quote: Quote): Promise<DeliveryResult> {
 
   if (typeof nav.share === 'function' && nav.canShare?.({ files: [file] })) {
     try {
-      await nav.share({ files: [file], title: `M-TECH quote ${quote.ref}` });
+      await nav.share({ files: [file], title: `Click Mind quote ${quote.ref}` });
       return 'shared';
     } catch (error) {
       if (error instanceof DOMException && error.name === 'AbortError') return 'dismissed';
@@ -563,3 +563,4 @@ export async function sendQuoteEmail(quote: Quote): Promise<EmailResult> {
     return 'failed';
   }
 }
+

@@ -9,7 +9,7 @@ export const successStory = {
   eyebrow: 'Success story',
   title: 'A restaurant website that started taking orders online',
   quote:
-    'M-TECH rebuilt our restaurant website in under two weeks. Orders from the site doubled in the first month, and the team explained every step in plain language — from the first call to launch day.',
+    'Click Mind rebuilt our restaurant website in under two weeks. Orders from the site doubled in the first month, and the team explained every step in plain language — from the first call to launch day.',
   name: 'Achieng Odhiambo',
   role: 'Owner, Riverside Bites',
   service: 'Website Development',
@@ -22,3 +22,4 @@ export const successStory = {
 
 export const successStoryDemoNote =
   'Sample success story. A real approved client case will replace this.';
+

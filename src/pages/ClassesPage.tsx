@@ -3,9 +3,10 @@ import { Classes } from '../sections/Classes';
 
 export function ClassesPage() {
   return (
-    <div className="bg-navy pt-[72px]">
-      <Breadcrumbs items={[{ label: 'Classes' }]} tone="dark" />
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
+      <Breadcrumbs items={[{ label: 'Classes' }]} />
       <Classes />
     </div>
   );
 }
+

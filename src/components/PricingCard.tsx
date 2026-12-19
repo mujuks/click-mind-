@@ -13,7 +13,7 @@ export function PricingCard({ group, index }: PricingCardProps) {
 
   return (
     <Reveal delay={index * 0.08} className="h-full">
-      <article className="group flex h-full flex-col rounded-[24px] border border-navy/10 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-electric/40 hover:shadow-card-hover">
+      <article className="group flex h-full flex-col rounded-[24px] border border-navy/10 bg-white/95 p-7 shadow-card dark:bg-[#162235]/92 dark:border-white/10 transition-all duration-300 hover:-translate-y-1.5 hover:border-electric/40 hover:shadow-card-hover">
         <div className="flex items-center gap-4">
           <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-ice p-3.5 text-action transition-colors group-hover:bg-electric group-hover:text-white">
             <Icon size={24} aria-hidden />
@@ -54,3 +54,4 @@ export function PricingCard({ group, index }: PricingCardProps) {
     </Reveal>
   );
 }
+

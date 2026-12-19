@@ -44,7 +44,7 @@ export function ProjectModal({ item, onClose }: ProjectModalProps) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reduce ? undefined : { opacity: 0, y: 16, scale: 0.98 }}
             transition={{ duration: reduce ? 0 : 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[28px] border border-navy/10 bg-white shadow-[0_40px_100px_-40px_rgb(6_21_46_/_0.7)]"
+            className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[28px] border border-navy/10 bg-white shadow-[0_40px_100px_-40px_rgb(29_29_31_/_0.7)]"
           >
             <button
               type="button"
@@ -55,7 +55,7 @@ export function ProjectModal({ item, onClose }: ProjectModalProps) {
               <X size={18} aria-hidden />
             </button>
 
-            <div className="overflow-hidden rounded-t-[28px] bg-[linear-gradient(135deg,#0B2A55_0%,#0A56B5_55%,#087BFA_100%)]">
+            <div className="overflow-hidden rounded-t-[28px] bg-[linear-gradient(135deg,#2F3A45_0%,#5E9ED6_55%,#A9D4F5_100%)]">
               <ProjectMockup variant={item.mock} />
             </div>
 
@@ -105,3 +105,6 @@ export function ProjectModal({ item, onClose }: ProjectModalProps) {
     </AnimatePresence>
   );
 }
+
+
+

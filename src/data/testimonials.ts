@@ -4,7 +4,7 @@ export type Testimonial = {
   name: string;
   /** Role or business the person represents. */
   role: string;
-  /** M-TECH service the feedback relates to. */
+  /** Click Mind service the feedback relates to. */
   service: string;
   /** Rating out of 5 — rendered as stars on the card. */
   rating: number;
@@ -19,7 +19,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 'restaurant-website',
     quote:
-      'M-TECH rebuilt our restaurant website in under two weeks. Orders from the site doubled in the first month and the team explained every step in plain language.',
+      'Click Mind rebuilt our restaurant website in under two weeks. Orders from the site doubled in the first month and the team explained every step in plain language.',
     name: 'Achieng Odhiambo',
     role: 'Owner, Riverside Bites',
     service: 'Website Development',
@@ -74,3 +74,4 @@ export const testimonials: Testimonial[] = [
 
 export const testimonialsDemoNote =
   'Sample testimonials. Real client reviews will replace these.';
+

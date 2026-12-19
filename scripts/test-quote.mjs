@@ -96,7 +96,7 @@ const docText = (await page.$eval('.quote-doc, [data-quote-doc], main', (el) => 
 for (const item of selected) check(`screen doc shows: ${item}`, docText.includes(item));
 for (const item of unselected) check(`screen doc omits: ${item}`, !docText.includes(item));
 
-check('status mentions PDF filename', /M-TECH-Quote-MT-/.test(docText), '');
+check('status mentions PDF filename', /Click Mind-Quote-CM-/.test(docText), '');
 
 // Validation: no items selected
 await page.click('button[type="text"], button:has-text("New quote")').catch(() => {});
@@ -127,3 +127,4 @@ await browser.close();
 const failed = results.filter((r) => !r.ok);
 console.log(`\n${results.length - failed.length}/${results.length} passed`);
 process.exit(failed.length ? 1 : 0);
+

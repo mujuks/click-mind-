@@ -11,11 +11,11 @@ export function Credentials() {
   return (
     <section
       aria-labelledby="credentials-heading"
-      className="relative overflow-hidden bg-[linear-gradient(160deg,#06152E_0%,#0B2A55_55%,#0A56B5_130%)] py-20 sm:py-24"
+      className="relative overflow-hidden bg-[linear-gradient(160deg,#1D1D1F_0%,#2F3A45_55%,#5E9ED6_130%)] py-20 sm:py-24"
     >
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_55%_45%_at_85%_10%,rgb(8_123_250_/_0.3),transparent_65%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_55%_45%_at_85%_10%,rgb(94_158_214_/_0.3),transparent_65%)]"
       />
       <div
         aria-hidden
@@ -89,3 +89,6 @@ export function Credentials() {
     </section>
   );
 }
+
+
+

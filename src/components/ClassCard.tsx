@@ -23,7 +23,7 @@ export function ClassCard({ course, index, onEnroll }: ClassCardProps) {
     <Reveal delay={index * 0.1} className="h-full">
       <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-navy/10 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-hover">
         {/* Gradient image area */}
-        <div className="relative h-40 overflow-hidden bg-[linear-gradient(135deg,#06152E_0%,#0A56B5_55%,#087BFA_100%)]">
+        <div className="relative h-40 overflow-hidden bg-[linear-gradient(135deg,#1D1D1F_0%,#5E9ED6_55%,#A9D4F5_100%)]">
           <div
             aria-hidden
             className="absolute inset-0 bg-[radial-gradient(ellipse_85%_75%_at_18%_0%,rgb(255_255_255_/_0.22),transparent_62%)]"
@@ -90,3 +90,6 @@ export function ClassCard({ course, index, onEnroll }: ClassCardProps) {
     </Reveal>
   );
 }
+
+
+

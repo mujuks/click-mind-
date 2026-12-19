@@ -25,7 +25,7 @@ export function Footer() {
     <footer className="relative overflow-hidden bg-navy text-white print:hidden">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-40 [background-image:radial-gradient(circle_at_15%_0%,rgb(8_123_250_/_0.35),transparent_45%),radial-gradient(circle_at_85%_100%,rgb(8_123_250_/_0.25),transparent_45%)]"
+        className="pointer-events-none absolute inset-0 opacity-40 [background-image:radial-gradient(circle_at_15%_0%,rgb(94_158_214_/_0.35),transparent_45%),radial-gradient(circle_at_85%_100%,rgb(94_158_214_/_0.25),transparent_45%)]"
       />
 
       <div className="container-site relative py-16 sm:py-20">
@@ -159,3 +159,6 @@ export function Footer() {
     </footer>
   );
 }
+
+
+

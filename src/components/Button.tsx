@@ -15,8 +15,8 @@ const base =
 
 const variants: Record<ButtonVariant, string> = {
   amber:
-    'bg-amber text-navy shadow-[0_14px_36px_-14px_rgb(245_166_35_/_0.85)] hover:-translate-y-0.5 hover:shadow-[0_18px_44px_-14px_rgb(245_166_35_/_0.95)]',
-  blue: 'bg-action text-white shadow-[0_14px_36px_-14px_rgb(10_108_224_/_0.85)] hover:-translate-y-0.5 hover:bg-action-dark',
+    'bg-amber text-navy shadow-[0_14px_36px_-14px_rgb(255_138_61_/_0.85)] hover:-translate-y-0.5 hover:shadow-[0_18px_44px_-14px_rgb(255_138_61_/_0.95)]',
+  blue: 'bg-action text-white shadow-[0_14px_36px_-14px_rgb(0_113_227_/_0.85)] hover:-translate-y-0.5 hover:bg-action-dark',
   glass:
     'border border-white/35 bg-white/10 text-white backdrop-blur-md hover:-translate-y-0.5 hover:border-white/60 hover:bg-white/20',
 };
@@ -87,3 +87,6 @@ export function ButtonLink({
     </a>
   );
 }
+
+
+

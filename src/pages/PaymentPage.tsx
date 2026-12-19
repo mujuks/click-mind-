@@ -63,7 +63,7 @@ export function PaymentPage() {
 
   if (!enroll || !course || units.length === 0 || total <= 0) {
     return (
-      <div className="bg-ice pt-[72px]">
+      <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
         <section className="py-20">
           <div className="container-site mx-auto max-w-lg text-center">
             <AlertCircle size={40} className="mx-auto text-amber-dark" aria-hidden />
@@ -118,7 +118,7 @@ export function PaymentPage() {
   const Icon = course.icon;
 
   return (
-    <div className="bg-ice pt-[72px]">
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
       <section className="py-16 sm:py-20">
         <div className="container-site">
           <SectionHeading
@@ -132,7 +132,7 @@ export function PaymentPage() {
             {/* Order summary */}
             <div className="rounded-[24px] border border-navy/10 bg-white p-6 shadow-card sm:p-7">
               <div className="flex items-center gap-3 border-b border-navy/10 pb-5">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[linear-gradient(135deg,#06152E,#087BFA)]">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[linear-gradient(135deg,#1D1D1F,#A9D4F5)]">
                   <Icon size={22} className="text-white" aria-hidden strokeWidth={1.75} />
                 </span>
                 <div>
@@ -361,3 +361,7 @@ export function PaymentPage() {
     </div>
   );
 }
+
+
+
+

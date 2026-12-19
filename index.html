@@ -4,27 +4,27 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06152E" />
-    <title>M-TECH | Build • Design • Grow — Websites, Branding & Digital Solutions</title>
+    <meta name="theme-color" content="#F5F5F7" />
+    <title>Click Mind | Build • Design • Grow — Websites, Branding & Digital Solutions</title>
     <meta
       name="description"
-      content="M-TECH is a Kenyan digital agency offering website development, graphic design and branding, business and social media designs, custom digital solutions, and training classes in coding, photography and insurance. Your Vision. Our Creativity. Digital Excellence."
+      content="Click Mind is a Kenyan digital agency offering website development, graphic design and branding, business and social media designs, custom digital solutions, and training classes in coding, photography and insurance. Your Vision. Our Creativity. Digital Excellence."
     />
-    <meta name="author" content="M-TECH" />
+    <meta name="author" content="Click Mind" />
     <meta
       name="keywords"
-      content="M-TECH, digital agency Kenya, website development, graphic design, branding, social media designs, custom digital solutions, coding classes, photography classes, insurance classes"
+      content="Click Mind, digital agency Kenya, website development, graphic design, branding, social media designs, custom digital solutions, coding classes, photography classes, insurance classes"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="M-TECH | Build • Design • Grow" />
+    <meta property="og:title" content="Click Mind | Build • Design • Grow" />
     <meta
       property="og:description"
       content="Your Vision. Our Creativity. Digital Excellence. Websites, branding, custom digital solutions and training classes from a Kenyan digital agency."
     />
-    <meta property="og:site_name" content="M-TECH" />
+    <meta property="og:site_name" content="Click Mind" />
     <meta property="og:locale" content="en_KE" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="M-TECH | Build • Design • Grow" />
+    <meta name="twitter:title" content="Click Mind | Build • Design • Grow" />
     <meta
       name="twitter:description"
       content="Your Vision. Our Creativity. Digital Excellence. Websites, branding, digital solutions and training classes."
@@ -35,9 +35,26 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (() => {
+        try {
+          const stored = localStorage.getItem('theme');
+          const dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.classList.toggle('dark', dark);
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        } catch {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+
+
+
+
+
+
+

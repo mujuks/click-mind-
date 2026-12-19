@@ -3,37 +3,24 @@ import { ChevronRight, Home } from 'lucide-react';
 
 type BreadcrumbItem = {
   label: string;
-  /** Route path; omit for the current (last) page. */
   to?: string;
 };
 
 type BreadcrumbsProps = {
   items: BreadcrumbItem[];
-  /** Tones match the page background under the navbar. */
-  tone?: 'light' | 'dark';
 };
 
-/**
- * Inner-page breadcrumb bar — "Home / About Us" style, mirroring the
- * reference site. The last item is rendered as the current page.
- */
-export function Breadcrumbs({ items, tone = 'light' }: BreadcrumbsProps) {
-  const dark = tone === 'dark';
-
+export function Breadcrumbs({ items }: BreadcrumbsProps) {
   return (
     <nav
       aria-label="Breadcrumb"
-      className={`border-b ${dark ? 'border-white/10 bg-navy' : 'border-navy/10 bg-white'}`}
+      className="border-b border-navy/10 bg-white/80 backdrop-blur-sm dark:border-white/10 dark:bg-[#111214]/70"
     >
       <ol className="container-site flex flex-wrap items-center gap-1.5 py-3.5 text-sm">
         <li className="flex items-center gap-1.5">
           <Link
             to="/"
-            className={`inline-flex min-h-[32px] items-center gap-1.5 font-medium transition-colors ${
-              dark
-                ? 'text-ice/70 hover:text-electric-soft'
-                : 'text-muted hover:text-action'
-            }`}
+            className="inline-flex min-h-[32px] items-center gap-1.5 font-medium text-muted transition-colors hover:text-action dark:text-[#a1a1a6] dark:hover:text-[#7bb7e6]"
           >
             <Home size={14} aria-hidden />
             Home
@@ -46,24 +33,20 @@ export function Breadcrumbs({ items, tone = 'light' }: BreadcrumbsProps) {
             <li key={item.label} className="flex items-center gap-1.5">
               <ChevronRight
                 size={14}
-                className={dark ? 'text-ice/40' : 'text-muted/60'}
+                className="text-muted/60 dark:text-[#7d8793]"
                 aria-hidden
               />
               {isLast || !item.to ? (
                 <span
                   aria-current="page"
-                  className={`font-semibold ${dark ? 'text-white' : 'text-navy'}`}
+                  className="font-semibold text-navy dark:text-white"
                 >
                   {item.label}
                 </span>
               ) : (
                 <Link
                   to={item.to}
-                  className={`inline-flex min-h-[32px] items-center font-medium transition-colors ${
-                    dark
-                      ? 'text-ice/70 hover:text-electric-soft'
-                      : 'text-muted hover:text-action'
-                  }`}
+                  className="inline-flex min-h-[32px] items-center font-medium text-muted transition-colors hover:text-action dark:text-[#a1a1a6] dark:hover:text-[#7bb7e6]"
                 >
                   {item.label}
                 </Link>

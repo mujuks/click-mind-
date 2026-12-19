@@ -4,8 +4,8 @@ import { Reveal } from '../components/Reveal';
 
 export function NotFoundPage() {
   return (
-    <div className="bg-navy pt-[72px]">
-      <section className="relative overflow-hidden bg-[linear-gradient(135deg,#06152E_0%,#0B2A55_55%,#0A56B5_120%)] py-24 sm:py-32">
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
+      <section className="relative overflow-hidden bg-[linear-gradient(135deg,#14283D_0%,#1F3F5E_55%,#2E78B5_120%)] dark:bg-[linear-gradient(135deg,#0b1220_0%,#162235_55%,#1f3f5e_120%)] py-24 sm:py-32">
         <div
           aria-hidden
           className="absolute inset-0 bg-[radial-gradient(ellipse_65%_55%_at_50%_-10%,rgb(255_255_255_/_0.18),transparent_70%)]"
@@ -39,7 +39,7 @@ export function NotFoundPage() {
             <div className="mt-9 flex flex-wrap justify-center gap-3">
               <Link
                 to="/"
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-amber px-6 py-3.5 text-sm font-semibold tracking-wide text-navy shadow-[0_14px_36px_-14px_rgb(245_166_35_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_44px_-14px_rgb(245_166_35_/_0.95)]"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-amber px-6 py-3.5 text-sm font-semibold tracking-wide text-navy shadow-[0_14px_36px_-14px_rgb(255_138_61_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_44px_-14px_rgb(255_138_61_/_0.95)]"
               >
                 Back to home
                 <ArrowRight size={16} aria-hidden />
@@ -57,3 +57,8 @@ export function NotFoundPage() {
     </div>
   );
 }
+
+
+
+
+

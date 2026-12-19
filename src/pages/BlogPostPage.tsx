@@ -87,12 +87,12 @@ export function BlogPostPage() {
           )}
 
           <Reveal delay={0.1}>
-            <div className="mt-12 rounded-[24px] bg-[linear-gradient(135deg,#06152E_0%,#0B2A55_55%,#0A56B5_120%)] p-8 text-center sm:p-10">
+            <div className="mt-12 rounded-[24px] bg-[linear-gradient(135deg,#1D1D1F_0%,#2F3A45_55%,#5E9ED6_120%)] p-8 text-center sm:p-10">
               <h2 className="font-display text-xl font-extrabold tracking-tight text-white sm:text-2xl">
                 Ready to start your project?
               </h2>
               <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ice/75">
-                Get an instant quote or talk to the M-TECH team about your next build.
+                Get an instant quote or talk to the Click Mind team about your next build.
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <Link
@@ -116,3 +116,7 @@ export function BlogPostPage() {
     </div>
   );
 }
+
+
+
+

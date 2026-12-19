@@ -48,7 +48,7 @@ export function Portfolio() {
                   onClick={() => setActive(category)}
                   className={`min-h-[40px] shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-xs font-semibold transition-all duration-300 sm:text-sm ${
                     isActive
-                      ? 'bg-action text-white shadow-[0_10px_24px_-12px_rgb(10_108_224_/_0.9)]'
+                      ? 'bg-action text-white shadow-[0_10px_24px_-12px_rgb(0_113_227_/_0.9)]'
                       : 'text-navy/70 hover:bg-white hover:text-navy'
                   }`}
                 >
@@ -96,3 +96,6 @@ export function Portfolio() {
     </section>
   );
 }
+
+
+

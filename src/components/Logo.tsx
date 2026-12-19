@@ -6,31 +6,29 @@ type LogoProps = {
 };
 
 export function Logo({ tone = 'dark', className = '' }: LogoProps) {
-  const dark = tone === 'dark';
-
   return (
     <Link
       to="/"
-      aria-label="M-TECH — home"
-      className={`group inline-flex items-center gap-2.5 ${className}`}
+      aria-label="Click Mind — home"
+      className={`group inline-flex items-center gap-3 ${className}`}
     >
-      <span
-        aria-hidden
-        className="relative flex h-9 w-9 items-center justify-center"
-      >
-        <span
-          className={`h-5 w-5 rotate-45 rounded-[5px] ${
-            dark ? 'bg-electric' : 'bg-electric'
-          } shadow-[0_0_16px_4px_rgb(8_123_250_/_0.55)] transition-transform duration-300 group-hover:rotate-[60deg]`}
-        />
-      </span>
+      <img
+        src="/logo.jpeg"
+        alt="Click Mind logo"
+        className="h-10 w-10 rounded-full object-cover ring-2 ring-electric/40 shadow-[0_0_16px_2px_rgb(94_158_214_/_0.25)] transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11"
+      />
       <span
         className={`font-display text-xl font-extrabold tracking-tight ${
-          dark ? 'text-navy' : 'text-white'
+          tone === 'dark' ? 'text-navy dark:text-white' : 'text-white'
         }`}
       >
-        M<span className="text-electric">-</span>TECH
+        Click <span className="text-electric">Mind</span>
       </span>
     </Link>
   );
 }
+
+
+
+
+

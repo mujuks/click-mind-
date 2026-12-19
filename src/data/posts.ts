@@ -29,7 +29,7 @@ export const posts: Post[] = [
     excerpt:
       'A website is often the first impression a customer has of your business. Here is why a professional site still matters for Kenyan SMEs.',
     date: '2026-11-12',
-    author: 'M-TECH Team',
+    author: 'Click Mind Team',
     tag: 'Web',
     readingTime: '5 min read',
     demo: true,
@@ -46,7 +46,7 @@ export const posts: Post[] = [
     excerpt:
       'Pretty posts are not enough. These practical design tips help your graphics stop the scroll and drive real action.',
     date: '2026-10-28',
-    author: 'M-TECH Team',
+    author: 'Click Mind Team',
     tag: 'Design',
     readingTime: '4 min read',
     demo: true,
@@ -63,7 +63,7 @@ export const posts: Post[] = [
     excerpt:
       'Portfolio, process, pricing, and post-launch support — the four questions to ask before hiring any digital agency.',
     date: '2026-10-05',
-    author: 'M-TECH Team',
+    author: 'Click Mind Team',
     tag: 'Business',
     readingTime: '6 min read',
     demo: true,
@@ -79,3 +79,4 @@ export const posts: Post[] = [
 
 export const postsDemoNote =
   'Sample articles for layout. Published posts will replace these.';
+

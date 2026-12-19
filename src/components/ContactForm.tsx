@@ -50,7 +50,7 @@ function validate(state: FormState): FormErrors {
  */
 async function submitInquiry(state: FormState): Promise<void> {
   const message = [
-    'New project inquiry — M-TECH website',
+    'New project inquiry — Click Mind website',
     '',
     `Name: ${state.name}`,
     `Email: ${state.email}`,
@@ -393,7 +393,7 @@ export function ContactForm({ presetService = '', presetNonce = 0 }: ContactForm
       <button
         type="submit"
         disabled={status === 'loading'}
-        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-action px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_36px_-14px_rgb(10_108_224_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-action-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-action px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_36px_-14px_rgb(0_113_227_/_0.85)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-action-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {status === 'loading' ? (
           <>
@@ -410,8 +410,12 @@ export function ContactForm({ presetService = '', presetNonce = 0 }: ContactForm
 
       <p className="text-center text-xs leading-relaxed text-muted">
         Required fields are marked *. Your message opens in WhatsApp so you can send
-        it directly to M-TECH.
+        it directly to Click Mind.
       </p>
     </form>
   );
 }
+
+
+
+

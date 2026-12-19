@@ -8,7 +8,7 @@ export function Why() {
       <div className="container-site">
         <SectionHeading
           id="why-heading"
-          eyebrow="Why choose M-TECH"
+          eyebrow="Why choose Click Mind"
           title="Why work with us?"
           highlight="Why"
         />
@@ -22,3 +22,4 @@ export function Why() {
     </section>
   );
 }
+

@@ -14,7 +14,7 @@ export function PortfolioCard({ item, index, onView }: PortfolioCardProps) {
   return (
     <Reveal delay={Math.min(index * 0.07, 0.3)} className="h-full">
       <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-navy/10 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-electric/40 hover:shadow-card-hover">
-        <div className="relative overflow-hidden bg-[linear-gradient(135deg,#0B2A55_0%,#0A56B5_55%,#087BFA_100%)]">
+        <div className="relative overflow-hidden bg-[linear-gradient(135deg,#2F3A45_0%,#5E9ED6_55%,#A9D4F5_100%)]">
           {item.image ? (
             <img
               src={item.image}
@@ -60,3 +60,6 @@ export function PortfolioCard({ item, index, onView }: PortfolioCardProps) {
     </Reveal>
   );
 }
+
+
+

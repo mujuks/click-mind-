@@ -12,7 +12,7 @@ export const vision = {
 };
 
 export const aboutIntro =
-  'At M-TECH, we believe every great idea deserves an exceptional digital presence. We are passionate about combining creativity, technology, and innovation to deliver digital solutions that help individuals and businesses succeed.';
+  'At Click Mind, we believe every great idea deserves an exceptional digital presence. We are passionate about combining creativity, technology, and innovation to deliver digital solutions that help individuals and businesses succeed.';
 
 export const values = [
   'Creativity',
@@ -60,3 +60,4 @@ export const whyFeatures: Feature[] = [
     icon: Target,
   },
 ];
+

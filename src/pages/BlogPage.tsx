@@ -8,7 +8,7 @@ export function BlogPage() {
   const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 
   return (
-    <div className="bg-ice pt-[72px]">
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
       <Breadcrumbs items={[{ label: 'Blog' }]} />
 
       <section aria-labelledby="blog-heading" className="py-16 sm:py-20">
@@ -37,3 +37,4 @@ export function BlogPage() {
     </div>
   );
 }
+

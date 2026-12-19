@@ -1,8 +1,8 @@
-# M-TECH — Digital Agency Website
+# Click Mind - Digital Agency Website
 
 **Your Vision. Our Creativity. Digital Excellence.** · **Build • Design • Grow**
 
-A premium, fully responsive multi-page website for **M-TECH**, a Kenyan digital
+A premium, fully responsive multi-page website for **Click Mind**, a Kenyan digital
 agency offering website development, graphic design & branding, business and
 social media designs, custom digital solutions, and training classes in coding,
 photography and insurance.
@@ -152,7 +152,7 @@ asks for the customer's name, e-mail, WhatsApp number and service, then:
 3. **Delivers the PDF.** On submit the file is handed to the operating system's
    share sheet (`navigator.share` with the PDF attached), where the customer
    picks WhatsApp, e-mail, Drive, etc. Browsers without file sharing fall back
-   to an automatic download of `M-TECH-Quote-<ref>.pdf`.
+   to an automatic download of `Click Mind-Quote-<ref>.pdf`.
 4. **E-mails a copy** with the PDF attached when `siteConfig.quoteEmailEndpoint`
    is set. While it is empty the page says so honestly and never claims a
    message was sent.
@@ -240,3 +240,5 @@ src/
     `demo: false` when publishing real copy
 15. **Newsletter endpoint** — `newsletterEndpoint` in `siteConfig.ts` to switch
     the footer form on (optional; it degrades honestly without it)
+
+

@@ -12,14 +12,14 @@ export function Classes() {
     <section id="classes" className="relative overflow-hidden bg-navy py-20 sm:py-24">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_20%_10%,rgb(8_123_250_/_0.3),transparent_45%),radial-gradient(circle_at_85%_90%,rgb(10_86_181_/_0.4),transparent_45%)]"
+        className="pointer-events-none absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_20%_10%,rgb(94_158_214_/_0.3),transparent_45%),radial-gradient(circle_at_85%_90%,rgb(94_158_214_/_0.4),transparent_45%)]"
       />
 
       <div className="container-site relative">
         <SectionHeading
           eyebrow="Classes & training"
-          title="Learn new skills with M-TECH classes"
-          highlight="M-TECH classes"
+          title="Learn new skills with Click Mind classes"
+          highlight="Click Mind classes"
           subtitle="Practical, guided classes in coding, photography and insurance."
           tone="dark"
         />
@@ -52,3 +52,7 @@ export function Classes() {
     </section>
   );
 }
+
+
+
+

@@ -3,9 +3,10 @@ import { Pricing } from '../sections/Pricing';
 
 export function PricingPage() {
   return (
-    <div className="bg-navy pt-[72px]">
-      <Breadcrumbs items={[{ label: 'Pricing' }]} tone="dark" />
+    <div className="bg-[#fbfbfd] pt-[72px] dark:bg-[#0b1220]">
+      <Breadcrumbs items={[{ label: 'Pricing' }]} />
       <Pricing />
     </div>
   );
 }
+

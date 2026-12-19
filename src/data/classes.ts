@@ -8,7 +8,7 @@ import { Code2, Camera, ShieldCheck, type LucideIcon } from 'lucide-react';
  *  Coding: eMobilis in-person courses KES 14,000 – 69,500; Finstock
  *  Python 1 month = 15,000; OUK web dev short course = 5,000; budget
  *  online full-stack certs ~15,600/12 weeks; bootcamps 50,000 – 150,000
- *  (not offered here) — so M-TECH units sit mid-market at 5,000 – 35,000.
+ *  (not offered here) — so Click Mind units sit mid-market at 5,000 – 35,000.
  *  Photography: certificate cohorts run KES 12,000 – 17,000/month
  *  (Visualdo 12k, Music & Film Academy 13k, Sensei 15k), photo editing
  *  1 month = 25,000, boutique 5-day class = 9,000 — so units land at
@@ -275,7 +275,7 @@ export const classes: ClassCourse[] = [
   },
 ];
 
-export const classBannerMessage = "Hello M-TECH, I'd like to join a class.";
+export const classBannerMessage = "Hello Click Mind, I'd like to join a class.";
 
 export function findClassById(id: string): ClassCourse | undefined {
   return classes.find((c) => c.id === id);
@@ -293,4 +293,5 @@ export type EnrollPayload = { classId: string; units: string[] };
  * sessionStorage key that keeps a copy of the selection so a refresh on
  * /payment still works after the modal has closed.
  */
-export const ENROLL_STORAGE_KEY = 'mtech-enroll';
+export const ENROLL_STORAGE_KEY = 'CLICKMIND-enroll';
+
