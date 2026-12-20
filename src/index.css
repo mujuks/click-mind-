@@ -144,7 +144,8 @@
 
 /* Global dark-mode remap for existing light utilities */
 .dark .bg-white { background-color: #141c2a !important; }
-.dark .bg-white\\/95 { background-color: rgb(20 28 42 / 0.95) !important; }
+.dark .bg-white\/95 { background-color: rgb(20 28 42 / 0.95) !important; }
+.dark .bg-white\/96 { background-color: rgb(20 28 42 / 0.96) !important; }
 .dark .bg-white\/90 { background-color: rgb(20 28 42 / 0.92) !important; }
 .dark .bg-white\/80 { background-color: rgb(20 28 42 / 0.84) !important; }
 .dark .bg-white\/70 { background-color: rgb(20 28 42 / 0.72) !important; }
@@ -161,7 +162,21 @@
 .dark .text-muted { color: #a7b4c3 !important; }
 .dark .text-\[\#1d1d1f\] { color: #f5f7fa !important; }
 .dark .text-\[\#6e6e73\] { color: #a7b4c3 !important; }
+.dark .text-\[\#4b4b50\] { color: #c7ccd2 !important; }
+.dark .text-\[\#86868b\] { color: #9aa3ad !important; }
 .dark .text-ink\/35 { color: rgb(245 247 250 / 0.45) !important; }
+.dark .text-ink\/80 { color: rgb(245 247 250 / 0.84) !important; }
+.dark .text-ink\/85 { color: rgb(245 247 250 / 0.88) !important; }
+.dark .text-ink\/90 { color: rgb(245 247 250 / 0.92) !important; }
+.dark .text-navy\/20 { color: rgb(245 247 250 / 0.22) !important; }
+.dark .text-navy\/55 { color: rgb(245 247 250 / 0.62) !important; }
+.dark .text-navy\/70 { color: rgb(245 247 250 / 0.74) !important; }
+.dark .text-navy\/80 { color: rgb(245 247 250 / 0.84) !important; }
+.dark .text-navy\/85 { color: rgb(245 247 250 / 0.88) !important; }
+.dark .text-muted\/60 { color: rgb(167 180 195 / 0.72) !important; }
+.dark .text-muted\/70 { color: rgb(167 180 195 / 0.8) !important; }
+.dark .text-muted\/90 { color: rgb(167 180 195 / 0.94) !important; }
+.dark .placeholder\:text-muted\/60::placeholder { color: rgb(167 180 195 / 0.72) !important; }
 
 .dark .border-navy\/10,
 .dark .border-black\/10,
@@ -169,6 +184,8 @@
 .dark .border-navy\/15,
 .dark .border-black\/15 { border-color: rgb(255 255 255 / 0.16) !important; }
 .dark .border-navy\/30 { border-color: rgb(255 255 255 / 0.28) !important; }
+.dark .border-navy\/20,
+.dark .border-navy\/25 { border-color: rgb(255 255 255 / 0.2) !important; }
 
 .dark .hover\:bg-white:hover { background-color: #1a2435 !important; }
 .dark .hover\:bg-\[\#f5f5f7\]:hover { background-color: #1a2435 !important; }
