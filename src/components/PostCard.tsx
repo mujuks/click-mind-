@@ -25,15 +25,10 @@ export function PostCard({ post, index = 0 }: PostCardProps) {
             aria-hidden
             className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_80%_0%,rgb(255_255_255_/_0.18),transparent_70%)]"
           />
-          <div className="relative flex items-center justify-between gap-3">
+          <div className="relative flex items-center gap-3">
             <span className="rounded-full border border-white/30 bg-white/15 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur">
               {post.tag}
             </span>
-            {post.demo && (
-              <span className="rounded-full bg-amber px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-navy">
-                Sample
-              </span>
-            )}
           </div>
           <h3 className="relative mt-5 font-display text-lg font-extrabold leading-snug tracking-tight text-white">
             <Link

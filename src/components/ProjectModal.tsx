@@ -1,8 +1,7 @@
 import { useRef } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { X, ArrowUpRight, ImageOff } from 'lucide-react';
+import { X, ArrowUpRight } from 'lucide-react';
 import type { PortfolioItem } from '../data/portfolio';
-import { portfolioDemoNote } from '../data/portfolio';
 import { useDialog } from '../hooks/useDialog';
 import { ProjectMockup } from './ProjectMockup';
 
@@ -72,10 +71,8 @@ export function ProjectModal({ item, onClose }: ProjectModalProps) {
               <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
                 {item.description}
               </p>
-
-              <p className="mt-4 flex items-start gap-1.5 text-xs font-medium text-amber-dark">
-                <ImageOff size={13} className="mt-0.5 shrink-0" aria-hidden />
-                {portfolioDemoNote}
+              <p className="mt-4 text-xs font-medium text-muted">
+                Illustrative concept preview — your project is designed around your own brand.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-3">

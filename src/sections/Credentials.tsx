@@ -1,11 +1,11 @@
-import { ArrowUpRight, FileCheck2 } from 'lucide-react';
-import { credentials, credentialsDemoNote } from '../data/credentials';
+import { ArrowUpRight } from 'lucide-react';
+import { credentials } from '../data/credentials';
 import { SectionHeading } from '../components/SectionHeading';
 import { Reveal } from '../components/Reveal';
 
 /**
- * Trust & standards band — data protection, quality, professional ICT
- * standards. Certificate actions stay disabled until a real URL is set.
+ * Trust & standards band — data protection, quality delivery and
+ * professional practice. Certificate links appear only when a real URL is set.
  */
 export function Credentials() {
   return (
@@ -26,17 +26,11 @@ export function Credentials() {
         <SectionHeading
           id="credentials-heading"
           tone="dark"
-          eyebrow="Credentials"
+          eyebrow="Our standards"
           title="Trust & standards"
           highlight="standards"
-          subtitle="We uphold high standards in data protection, quality delivery, and professional ICT practice."
+          subtitle="The standards we hold ourselves to in data protection, quality delivery and professional practice."
         />
-
-        <Reveal>
-          <p className="mt-4 text-center text-xs font-medium italic text-ice/55">
-            {credentialsDemoNote}
-          </p>
-        </Reveal>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {credentials.map((cred, i) => {
@@ -57,7 +51,7 @@ export function Credentials() {
                     {cred.description}
                   </p>
 
-                  {hasLink ? (
+                  {hasLink && (
                     <a
                       href={cred.certificateUrl}
                       target="_blank"
@@ -67,18 +61,6 @@ export function Credentials() {
                       View certificate
                       <ArrowUpRight size={15} aria-hidden />
                     </a>
-                  ) : (
-                    <span
-                      aria-disabled="true"
-                      className="mt-6 inline-flex min-h-[44px] cursor-default items-center gap-1.5 self-start text-sm font-semibold text-ice/40"
-                      title="Certificate link coming soon"
-                    >
-                      <FileCheck2 size={15} aria-hidden />
-                      View certificate
-                      <span className="ml-1 rounded-full border border-white/20 px-2 py-0.5 text-[10px] uppercase tracking-wider">
-                        Soon
-                      </span>
-                    </span>
                   )}
                 </article>
               </Reveal>
@@ -89,6 +71,3 @@ export function Credentials() {
     </section>
   );
 }
-
-
-

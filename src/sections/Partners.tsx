@@ -1,47 +1,41 @@
-import { partners, partnersDemoNote } from '../data/partners';
+import { audiences } from '../data/audiences';
 import { Reveal } from '../components/Reveal';
 
 /**
- * Infinite logo/name marquee of partners and clients — mirrors the
- * "Our Partners" band on the reference site. Tiles are not links.
+ * Infinite marquee of the sectors and audiences we design and build for.
+ * Tiles are not links and do not represent client logos.
  */
 export function Partners() {
   const row = (hidden: boolean) => (
     <div className="flex gap-4 pr-4" aria-hidden={hidden || undefined}>
-      {partners.map((partner) => (
+      {audiences.map((audience) => (
         <div
-          key={partner.id}
-          className="flex h-[72px] w-[180px] shrink-0 items-center justify-center rounded-2xl border border-navy/10 bg-white px-5 shadow-sm"
+          key={audience.id}
+          className="flex h-[72px] min-w-[180px] shrink-0 items-center justify-center whitespace-nowrap rounded-2xl border border-navy/10 bg-white px-6 shadow-sm"
         >
-          {partner.logo ? (
-            <img
-              src={partner.logo}
-              alt={partner.name}
-              className="max-h-10 w-auto object-contain"
-              loading="lazy"
-            />
-          ) : (
-            <span className="text-sm font-bold uppercase tracking-wide text-navy/55">
-              {partner.name}
-            </span>
-          )}
+          <span className="text-sm font-bold uppercase tracking-wide text-navy/55">
+            {audience.name}
+          </span>
         </div>
       ))}
     </div>
   );
 
   return (
-    <section aria-labelledby="partners-heading" className="bg-white py-16 sm:py-20">
+    <section aria-labelledby="audiences-heading" className="bg-white py-16 sm:py-20">
       <div className="container-site">
-        <Reveal className="max-w-2xl mx-auto text-center">
-          <p className="eyebrow text-amber-dark">Our partners</p>
+        <Reveal className="max-w-3xl mx-auto text-center">
+          <p className="eyebrow text-amber-dark">Who we build for</p>
           <h2
-            id="partners-heading"
+            id="audiences-heading"
             className="heading-fluid mt-4 text-balance font-display font-extrabold leading-[1.1] tracking-[-0.02em] text-navy"
           >
-            Trusted by businesses <span className="text-action">worldwide</span>
+            Digital solutions for businesses{' '}
+            <span className="text-action">across Kenya</span>
           </h2>
-          <p className="mt-3 text-xs font-medium italic text-muted">{partnersDemoNote}</p>
+          <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
+            From retail and hospitality to education, health and professional services.
+          </p>
         </Reveal>
       </div>
 

@@ -3,7 +3,6 @@ import {
   Palette,
   Megaphone,
   Boxes,
-  Smartphone,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -77,20 +76,6 @@ export const services: Service[] = [
       'Custom Digital Tools',
     ],
     icon: Boxes,
-  },
-  {
-    id: 'responsive-modern-websites',
-    title: 'Responsive & Modern Websites',
-    description:
-      'Create seamless experiences across smartphones, tablets, laptops, and desktop computers.',
-    items: [
-      'Mobile-First Development',
-      'Responsive Layouts',
-      'Modern UI/UX',
-      'Performance Optimization',
-      'Cross-Browser Compatibility',
-    ],
-    icon: Smartphone,
   },
 ];
 

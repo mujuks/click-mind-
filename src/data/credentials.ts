@@ -1,47 +1,44 @@
 import { ShieldCheck, Award, BadgeCheck, type LucideIcon } from 'lucide-react';
 
 /**
- * Trust & standards badges (homepage credentials band).
+ * Standards band on the homepage.
  *
- * PLACEHOLDER STRUCTURE — descriptions are generic until the owner supplies
- * real certificates. Leave `certificateUrl` empty to render the action as a
- * disabled "coming soon" control (no dead links).
+ * These describe how Click Mind works day to day. To link a real certificate
+ * or policy document, add its URL to `certificateUrl`; entries without one
+ * simply omit the link (no placeholder buttons).
  */
 export type Credential = {
   id: string;
   title: string;
   description: string;
   icon: LucideIcon;
-  /** Real certificate URL once available; empty string hides the live link. */
+  /** Optional real certificate/policy URL; empty hides the action. */
   certificateUrl: string;
 };
 
 export const credentials: Credential[] = [
   {
     id: 'data-protection',
-    title: 'Data Protection Compliance',
+    title: 'Data Protection & Privacy',
     description:
-      'Committed to secure and ethical handling of customer and business information.',
+      'We handle customer and business information securely and ethically.',
     icon: ShieldCheck,
     certificateUrl: '',
   },
   {
-    id: 'quality-management',
-    title: 'Quality Management',
+    id: 'quality-delivery',
+    title: 'Quality Delivery',
     description:
-      'Processes focused on consistent delivery, review, and customer satisfaction.',
+      'Every project is reviewed and tested before handover.',
     icon: Award,
     certificateUrl: '',
   },
   {
-    id: 'professional-standards',
-    title: 'Professional ICT Standards',
+    id: 'professional-practice',
+    title: 'Professional Practice',
     description:
-      'Delivery practices aligned with recognised ICT service and project standards.',
+      'Clear communication, written quotes and structured project steps on every engagement.',
     icon: BadgeCheck,
     certificateUrl: '',
   },
 ];
-
-export const credentialsDemoNote =
-  'Trust badges are illustrative. Certificates can be linked once supplied.';

@@ -1,10 +1,6 @@
 /**
  * Blog posts — homepage "Latest news" teaser and the /blog routes read
  * from this file only. Add a new object to `posts` and it appears on both.
- *
- * SAMPLE POSTS — every entry ships with `demo: true`, which renders a
- * visible notice on the site. Flip `demo` to `false` (or remove it) once
- * the copy is real and approved.
  */
 export type Post = {
   slug: string;
@@ -18,8 +14,6 @@ export type Post = {
   readingTime: string;
   /** Body paragraphs, rendered in order on the post page. */
   content: string[];
-  /** True while the post is placeholder copy — drives the demo notice. */
-  demo?: boolean;
 };
 
 export const posts: Post[] = [
@@ -32,7 +26,6 @@ export const posts: Post[] = [
     author: 'Click Mind Team',
     tag: 'Web',
     readingTime: '5 min read',
-    demo: true,
     content: [
       'A website is often the first place a customer checks before they call, visit, or buy. When that first impression is slow, outdated, or hard to use on a phone, many people simply move on to the next option.',
       'A professional website does three things well: it explains what you offer, it builds trust with clear contact details and proof of work, and it gives you a place to send traffic from social media, search, and word of mouth.',
@@ -49,7 +42,6 @@ export const posts: Post[] = [
     author: 'Click Mind Team',
     tag: 'Design',
     readingTime: '4 min read',
-    demo: true,
     content: [
       'The goal of a social media graphic is not to win a design award — it is to stop the scroll and earn the next action: a click, a share, a message, or a visit.',
       'Start with one message per post. If a viewer has to read three sentences to understand the offer, you have already lost them. Put the benefit first, the detail second.',
@@ -66,7 +58,6 @@ export const posts: Post[] = [
     author: 'Click Mind Team',
     tag: 'Business',
     readingTime: '6 min read',
-    demo: true,
     content: [
       'Choosing a digital partner is one of the highest-leverage decisions a growing business makes. The right team saves you months; the wrong one costs you money twice.',
       'First, look at the portfolio — not just pretty pictures, but projects similar to what you need, ideally with live links you can open on your phone.',
@@ -76,7 +67,4 @@ export const posts: Post[] = [
     ],
   },
 ];
-
-export const postsDemoNote =
-  'Sample articles for layout. Published posts will replace these.';
 

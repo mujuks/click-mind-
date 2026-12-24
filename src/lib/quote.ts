@@ -30,7 +30,6 @@ export type QuoteInput = {
 /** Maps the enquiry dropdown onto a group in `src/data/pricing.ts`. */
 const serviceToGroup: Record<string, string> = {
   'Website Development': 'website-development',
-  'Responsive & Modern Websites': 'website-development',
   'Graphic Design & Branding': 'graphic-design-branding',
   'Business & Social Media Designs': 'business-social-media',
   'Custom Digital Solutions': 'custom-digital-solutions',

@@ -26,9 +26,9 @@ export function Portfolio() {
       <div className="container-site">
         <SectionHeading
           eyebrow="Portfolio"
-          title="Our creative work"
-          highlight="creative work"
-          subtitle="Explore some of the digital experiences and creative solutions we bring to life."
+          title="Concepts across our services"
+          highlight="our services"
+          subtitle="Illustrative previews of the websites, brand identities, campaigns and digital tools we can build for your business. Every client project is shaped around your own goals."
         />
 
         {/* Category tabs */}

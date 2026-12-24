@@ -36,7 +36,7 @@ export type ClassCourse = {
   title: string;
   description: string;
   icon: LucideIcon;
-  /** OWNER: replace the bracketed placeholders with real details. */
+  /** Schedule/duration details shown on the class card. */
   duration: string;
   schedule: string;
   format: string;

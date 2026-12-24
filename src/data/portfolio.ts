@@ -35,9 +35,9 @@ export type PortfolioItem = {
 };
 
 /**
- * DEMONSTRATION projects only — clearly labelled as demos.
- * Replace with real work through this file (title, category, description, image, link).
- * Note shown on the site: "Demonstration project. Real portfolio work will replace this."
+ * Illustrative concept previews showing the kinds of work Click Mind creates.
+ * The section labels them as concepts; replace entries with real client work
+ * (title, category, description, image, link) as projects launch.
  */
 export const portfolioItems: PortfolioItem[] = [
   {
@@ -60,7 +60,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     id: 'poster-flyer-set',
-    title: 'Poster and flyer set',
+    title: 'Poster and flyer concept',
     category: 'Graphic Design',
     description:
       'A coordinated poster and flyer concept set built for print and digital promotion.',
@@ -95,6 +95,3 @@ export const portfolioItems: PortfolioItem[] = [
     mock: 'dashboard',
   },
 ];
-
-export const portfolioDemoNote =
-  'Demonstration project. Real portfolio work will replace this.';

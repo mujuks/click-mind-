@@ -12,12 +12,13 @@ type ContactPreset = {
   presetNonce?: number;
 };
 
-const isPlaceholder = (value: string) => value.startsWith('[');
+const hasValue = (value: string) => value.trim().length > 0 && !value.startsWith('[');
 
 export function Contact() {
   const { state } = useLocation();
   const { presetService = '', presetNonce = 0 } = (state ?? {}) as ContactPreset;
-  const tikTok = siteConfig.socials.find((social) => social.name === 'TikTok' && social.url);
+  const liveSocials = siteConfig.socials.filter((social) => social.url.length > 0);
+  const tikTok = liveSocials.find((social) => social.name === 'TikTok');
 
   const socialIcons: Record<string, typeof Facebook> = {
     Facebook,
@@ -25,6 +26,9 @@ export function Contact() {
     X: Send,
     YouTube: Youtube,
   };
+
+  const email = hasValue(siteConfig.email) ? siteConfig.email : '';
+  const location = hasValue(siteConfig.location) ? siteConfig.location : '';
 
   return (
     <section id="contact" className="bg-ice py-20 sm:py-24">
@@ -45,7 +49,7 @@ export function Contact() {
                 className="pointer-events-none absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_15%_0%,rgb(94_158_214_/_0.35),transparent_50%),radial-gradient(circle_at_90%_100%,rgb(94_158_214_/_0.45),transparent_50%)]"
               />
 
-              <div className="relative">
+              <div className="relative flex flex-1 flex-col">
                 <p className="eyebrow text-amber">Get in touch</p>
                 <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-white">
                   Talk to Click Mind
@@ -84,70 +88,44 @@ export function Contact() {
                     </div>
                   </li>
 
-                  <li>
-                    <p className="eyebrow text-electric-soft">Email</p>
-                    {isPlaceholder(siteConfig.email) ? (
-                      <p className="mt-2 flex items-center gap-2.5 text-sm text-ice/70">
-                        <Mail size={16} className="shrink-0 text-electric" aria-hidden />
-                        <span className="rounded border border-dashed border-white/25 px-2 py-1 text-ice/60">
-                          {siteConfig.email}
-                        </span>
-                      </p>
-                    ) : (
+                  {email && (
+                    <li>
+                      <p className="eyebrow text-electric-soft">Email</p>
                       <a
-                        href={`mailto:${siteConfig.email}`}
+                        href={`mailto:${email}`}
                         className="mt-2 flex min-h-[32px] items-center gap-2.5 text-sm text-ice/70 transition-colors hover:text-electric-soft"
                       >
                         <Mail size={16} className="shrink-0 text-electric" aria-hidden />
-                        {siteConfig.email}
+                        {email}
                       </a>
-                    )}
-                  </li>
+                    </li>
+                  )}
 
-                  <li>
-                    <p className="eyebrow text-electric-soft">Location</p>
-                    {isPlaceholder(siteConfig.location) ? (
+                  {location && (
+                    <li>
+                      <p className="eyebrow text-electric-soft">Location</p>
                       <p className="mt-2 flex items-center gap-2.5 text-sm text-ice/70">
                         <MapPin size={16} className="shrink-0 text-electric" aria-hidden />
-                        <span className="rounded border border-dashed border-white/25 px-2 py-1 text-ice/60">
-                          {siteConfig.location}
-                        </span>
+                        {location}
                       </p>
-                    ) : (
-                      <p className="mt-2 flex items-center gap-2.5 text-sm text-ice/70">
-                        <MapPin size={16} className="shrink-0 text-electric" aria-hidden />
-                        {siteConfig.location}
-                      </p>
-                    )}
-                  </li>
+                    </li>
+                  )}
                 </ul>
 
                 <div className="mt-7">
                   <p className="eyebrow text-electric-soft">Follow us</p>
                   <div className="mt-3 flex flex-wrap gap-2.5">
-                    {siteConfig.socials.map((s) => {
+                    {liveSocials.map((s) => {
                       const SocialIcon = socialIcons[s.name] ?? Send;
-                      const pending = s.url.length === 0;
-                      const className =
-                        'flex h-11 w-11 items-center justify-center rounded-xl border border-white/12 bg-white/5 text-ice/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-electric/60 hover:bg-electric hover:text-white';
-
-                      return pending ? (
-                        <span
-                          key={s.name}
-                          className={`${className} cursor-default opacity-55`}
-                          title={`${s.name} link coming soon`}
-                          aria-label={`${s.name} — link coming soon`}
-                        >
-                          {s.name === 'TikTok' ? <TikTokIcon className="h-[17px] w-[17px]" /> : <SocialIcon size={17} aria-hidden />}
-                        </span>
-                      ) : (
+                      return (
                         <a
                           key={s.name}
                           href={s.url}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={s.name}
-                          className={className}
+                          title={s.name}
+                          className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/12 bg-white/5 text-ice/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-electric/60 hover:bg-electric hover:text-white"
                         >
                           {s.name === 'TikTok' ? <TikTokIcon className="h-[17px] w-[17px]" /> : <SocialIcon size={17} aria-hidden />}
                         </a>
@@ -167,7 +145,7 @@ export function Contact() {
                   )}
                 </div>
 
-                <div className="mt-8">
+                <div className="mt-auto pt-8">
                   <WhatsAppButton full label="Chat on WhatsApp" />
                 </div>
               </div>
@@ -193,7 +171,3 @@ export function Contact() {
     </section>
   );
 }
-
-
-
-

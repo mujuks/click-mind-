@@ -4,13 +4,12 @@ import { Logo } from './Logo';
 import { NewsletterForm } from './NewsletterForm';
 import { TikTokIcon } from './TikTokIcon';
 import { siteConfig, navLinks } from '../data/siteConfig';
+import { services } from '../data/services';
 
-const serviceLinks = [
-  { label: 'Website Development', to: '/services' },
-  { label: 'Graphic Design', to: '/services' },
-  { label: 'Branding', to: '/services' },
-  { label: 'Custom Digital Solutions', to: '/services' },
-];
+const serviceLinks = services.map((service) => ({
+  label: service.title,
+  to: '/services',
+}));
 
 const quickLinks = [...navLinks, { label: 'Blog', to: '/blog' } as const];
 
@@ -105,36 +104,27 @@ export function Footer() {
           <div className="col-span-2 lg:col-span-3">
               <h3 className="eyebrow text-white">Social Media</h3>
               <div className="mt-4 flex flex-wrap gap-2">
-                {siteConfig.socials.map((s) => {
-                  const glyph = socialGlyphs[s.name] ?? s.name.slice(0, 2);
-                  const pending = s.url.length === 0;
-                  const className =
-                    'flex h-11 w-11 items-center justify-center rounded-xl border border-white/12 bg-white/5 text-xs font-bold uppercase text-ice/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-electric/60 hover:bg-electric hover:text-white';
-                  const content = s.name === 'TikTok' ? <TikTokIcon className="h-[18px] w-[18px]" /> : glyph;
+                {siteConfig.socials
+                  .filter((s) => s.url.length > 0)
+                  .map((s) => {
+                    const glyph = socialGlyphs[s.name] ?? s.name.slice(0, 2);
+                    const content =
+                      s.name === 'TikTok' ? <TikTokIcon className="h-[18px] w-[18px]" /> : glyph;
 
-                  return pending ? (
-                    <span
-                      key={s.name}
-                      className={`${className} cursor-default opacity-55`}
-                      title={`${s.name} link coming soon`}
-                      aria-label={`${s.name} - link coming soon`}
-                    >
-                      {content}
-                    </span>
-                  ) : (
-                    <a
-                      key={s.name}
-                      href={s.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={s.name}
-                      title={s.name}
-                      className={className}
-                    >
-                      {content}
-                    </a>
-                  );
-                })}
+                    return (
+                      <a
+                        key={s.name}
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={s.name}
+                        title={s.name}
+                        className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/12 bg-white/5 text-xs font-bold uppercase text-ice/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-electric/60 hover:bg-electric hover:text-white"
+                      >
+                        {content}
+                      </a>
+                    );
+                  })}
               </div>
           </div>
         </div>

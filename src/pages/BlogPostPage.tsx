@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, Clock, Tag, User } from 'lucide-re
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Reveal } from '../components/Reveal';
 import { NotFoundPage } from './NotFoundPage';
-import { posts, postsDemoNote } from '../data/posts';
+import { posts } from '../data/posts';
 
 const formatDate = (iso: string) =>
   new Date(`${iso}T00:00:00`).toLocaleDateString('en-KE', {
@@ -37,11 +37,6 @@ export function BlogPostPage() {
               <span className="rounded-full border border-electric/30 bg-electric/10 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-action">
                 {post.tag}
               </span>
-              {post.demo && (
-                <span className="rounded-full bg-amber px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-navy">
-                  Sample article
-                </span>
-              )}
             </div>
 
             <h1 className="mt-5 text-balance font-display text-3xl font-extrabold leading-[1.12] tracking-[-0.02em] text-navy sm:text-4xl">
@@ -77,14 +72,6 @@ export function BlogPostPage() {
               </Reveal>
             ))}
           </div>
-
-          {post.demo && (
-            <Reveal>
-              <p className="mt-10 rounded-2xl border border-dashed border-navy/25 bg-ice px-5 py-4 text-sm italic text-muted">
-                {postsDemoNote}
-              </p>
-            </Reveal>
-          )}
 
           <Reveal delay={0.1}>
             <div className="mt-12 rounded-[24px] bg-[linear-gradient(135deg,#1D1D1F_0%,#2F3A45_55%,#5E9ED6_120%)] p-8 text-center sm:p-10">

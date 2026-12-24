@@ -57,19 +57,25 @@ export function ThemeToggle({ className = '' }: { className?: string }) {
       aria-checked={isDark}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       onClick={toggle}
-      className={`inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-black/10 bg-white/80 px-2 text-[10px] font-semibold text-[#6e6e73] shadow-sm backdrop-blur transition hover:bg-white dark:border-white/15 dark:bg-white/10 dark:text-[#cfd8e3] ${className}`}
+      className={`group relative inline-grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-black/10 bg-[#fff8db] text-[#f59e0b] shadow-[0_5px_18px_-8px_rgba(15,23,42,.45)] backdrop-blur transition-all duration-500 hover:-translate-y-0.5 hover:rotate-3 hover:shadow-[0_8px_22px_-8px_rgba(245,158,11,.55)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2 dark:border-white/15 dark:bg-[#17243a] dark:text-[#b9dcff] dark:shadow-[0_6px_20px_-8px_rgba(96,165,250,.7)] dark:hover:shadow-[0_8px_24px_-8px_rgba(96,165,250,.8)] ${className}`}
       title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
     >
-      <Sun size={12} aria-hidden className={isDark ? 'opacity-45' : 'text-amber'} />
       <span
         aria-hidden
-        className={`relative h-5 w-9 rounded-full border transition-colors duration-300 ${isDark ? 'border-[#7bb7e6]/40 bg-[#1f6fb8]' : 'border-black/10 bg-[#d9d9de]'}`}
-      >
-        <span
-          className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white shadow-md transition-transform duration-300 ${isDark ? 'translate-x-4' : 'translate-x-0'}`}
-        />
-      </span>
-      <Moon size={12} aria-hidden className={isDark ? 'text-[#a9d4f5]' : 'opacity-45'} />
+        className="absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,.95),transparent_38%)] opacity-70 dark:bg-[radial-gradient(circle_at_30%_20%,rgba(147,197,253,.22),transparent_42%)]"
+      />
+      <Sun
+        size={19}
+        strokeWidth={1.8}
+        aria-hidden
+        className={`absolute transition-all duration-500 ease-out ${isDark ? 'rotate-90 scale-50 opacity-0' : 'rotate-0 scale-100 opacity-100'}`}
+      />
+      <Moon
+        size={19}
+        strokeWidth={1.8}
+        aria-hidden
+        className={`absolute transition-all duration-500 ease-out ${isDark ? '-rotate-12 scale-100 opacity-100' : 'rotate-90 scale-50 opacity-0'}`}
+      />
       <span className="sr-only">{isDark ? 'Dark mode' : 'Light mode'}</span>
     </button>
   );

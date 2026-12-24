@@ -1,16 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
-import { stats, statsDemoNote, type Stat } from '../data/stats';
+import { stats, type Stat } from '../data/stats';
 import { Reveal } from '../components/Reveal';
 
-/** Parses the numeric prefix from a value like "120" or returns null. */
+/** Returns a number to count up to, or null for plain text values. */
 function numericValue(value: Stat['value']): number | null {
   if (typeof value === 'number') return value;
   const match = value.replace(/[^\d]/g, '');
   if (!match) return null;
   const parsed = Number(match);
-  // Bracketed placeholders like "[00]+" count as non-numeric demo copy.
-  if (typeof value === 'string' && value.includes('[')) return null;
   return Number.isFinite(parsed) ? parsed : null;
 }
 
@@ -95,7 +93,7 @@ type StatsProps = {
   className?: string;
 };
 
-/** Animated counter grid — placeholder figures stay visibly marked. */
+/** Animated counter grid built from real catalogue counts. */
 export function Stats({ variant = 'band', className = '' }: StatsProps) {
   const isBand = variant === 'band';
 
@@ -136,13 +134,9 @@ export function Stats({ variant = 'band', className = '' }: StatsProps) {
               isBand ? 'text-white' : 'text-navy'
             }`}
           >
-            Results we&apos;re <span className={isBand ? 'text-amber' : 'text-action'}>proud of</span>
+            Click Mind at a{' '}
+            <span className={isBand ? 'text-amber' : 'text-action'}>glance</span>
           </h2>
-          <p
-            className={`mt-3 text-xs font-medium italic ${isBand ? 'text-ice/60' : 'text-muted'}`}
-          >
-            {statsDemoNote}
-          </p>
         </Reveal>
 
         <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">

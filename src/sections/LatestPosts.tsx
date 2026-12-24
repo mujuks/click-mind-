@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { posts, postsDemoNote } from '../data/posts';
+import { posts } from '../data/posts';
 import { SectionHeading } from '../components/SectionHeading';
 import { PostCard } from '../components/PostCard';
 import { Reveal } from '../components/Reveal';
@@ -21,12 +21,6 @@ export function LatestPosts() {
           highlight="latest news"
           subtitle="Practical tips on web, design, and growing your business online."
         />
-
-        <Reveal>
-          <p className="mt-4 text-center text-xs font-medium italic text-muted">
-            {postsDemoNote}
-          </p>
-        </Reveal>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {latest.map((post, i) => (

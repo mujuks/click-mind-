@@ -22,10 +22,10 @@ export const siteConfig = {
   /** Primary WhatsApp number (international format, no "+"). */
   whatsappPrimary: '254795270517',
 
-  /** OWNER: replace with the real business email. */
-  email: '[Email address]',
-  /** OWNER: replace with the real business location. */
-  location: '[Business location]',
+  /** OWNER: add the real business email. Left empty, it is hidden on the site. */
+  email: '',
+  /** OWNER: add the real business location. Left empty, it is hidden on the site. */
+  location: '',
 
   /**
    * OWNER: automatic quote e-mail delivery.
@@ -86,7 +86,6 @@ export const serviceOptions = [
   'Graphic Design & Branding',
   'Business & Social Media Designs',
   'Custom Digital Solutions',
-  'Responsive & Modern Websites',
   'Coding Classes',
   'Photography Classes',
   'Insurance Classes',
